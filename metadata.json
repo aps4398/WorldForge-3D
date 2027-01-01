@@ -1,0 +1,6 @@
+{
+  "name": "WorldForge AI",
+  "description": "Imagine It. Generate It. Play It. An AI-powered interactive 3D world generation and game-building platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
